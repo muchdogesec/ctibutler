@@ -83,8 +83,6 @@ idna==3.15
     #   requests
 ijson==3.4.0
     # via stix2arango
-importlib-metadata==8.7.0
-    # via python-arango
 inflection==0.5.1
     # via drf-spectacular
 jmespath==1.0.1
@@ -115,7 +113,7 @@ psycopg2-binary==2.9.10
     #   dogesec-commons
 pyjwt==2.15.0
     # via python-arango
-python-arango==8.2.1
+python-arango==8.3.4
     # via
     #   arango-cti-processor
     #   dogesec-commons
@@ -191,8 +189,3 @@ vine==5.1.0
     #   kombu
 wcwidth==0.2.13
     # via prompt-toolkit
-zipp==3.23.0
-    # via importlib-metadata
-
-# The following packages are considered to be unsafe in a requirements file:
-# setuptools
