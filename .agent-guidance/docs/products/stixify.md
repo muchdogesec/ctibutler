@@ -71,6 +71,21 @@ changes affecting `/v1/team/`, `/v1/reports/`, or `/v1/jobs/{id}/`, the
 `API-KEY` header, upload fields, job/report identifiers, or app URL construction
 must also build and exercise the Chrome extension.
 
+## Production test teams
+
+Stixify uses production for hosted verification. For authorized tests, the AI
+Codex operator may create and own a disposable team, upload synthetic reports,
+and run scoped checks without separate approval for each routine action. Mark
+all test imports TLP:RED from creation and verify they are inaccessible to other
+teams before using them. Keep test resources identifiable and record their IDs
+for cleanup. Remove only the resources created for the test, including fixture
+reports, temporary credentials and test archive objects, then verify cleanup.
+Do not reuse customer teams or customer reports as fixtures.
+
+## Public-source report imports
+
+For editorial uploads of publicly available source reports, select TLP:CLEAR at creation. Verify the report is publicly accessible before citing it in public copy. Record the original publisher URL in the report’s Sources field.
+
 ## Supporting repositories
 
 `file2txt`, `txt2stix`, `dogesec_commons`, `stix2arango`, `web_commons`,
